@@ -1,0 +1,14 @@
+# Default training configuration.
+# This file is illustrative — train.py reads CLI args, not YAML — but
+# keeping a `configs/` folder is a useful habit when projects grow:
+# it becomes the natural home for Hydra/OmegaConf configs, sweep
+# specs, or environment-specific overrides.
+
+model_type: lstm        # one of: dense, rnn, lstm, gru
+window_size: 24         # 24 = 1 day, 48 = 2 days, 168 = 1 week
+epochs: 20
+batch_size: 32
+learning_rate: 0.001
+num_series: 5
+patience: 5
+seed: 42
